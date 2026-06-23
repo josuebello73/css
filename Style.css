@@ -1,0 +1,30 @@
+/* selector por etiquetas */
+h1 {
+    color: rgb(255, 0, 0);
+    font-size: 30px;
+}
+
+header p{
+    color: rgb(47, 0, 255);
+    font-size: 20px;
+}
+main p{
+    color: #000000;
+    font-size: 35px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+article p{
+    color: rgb(230, 12, 238);
+    font-size: 25px;
+}
+
+/* selector por clase */    
+.subtitulo1{
+    color: rgb(38, 13, 179);
+    font-size: 25px;
+}
+/* selector por id */
+#footer1{
+    color: rgb(255, 0, 0);
+    font-size: 20px;
+}
